@@ -51,7 +51,3 @@ Também dá para colar o link na variável `FONTE`, no topo do script. Se o repo
 ## Saída
 
 O arquivo `vendas_limpo.csv`, com as mesmas colunas da base original, já padronizadas, mais a coluna `valor_numero`. Valores ausentes em `qtd_vendas` (7 linhas) foram mantidos como estão, porque essa coluna não é usada no cruzamento e não se deve inventar dado.
-
-## Próximos passos do desafio
-
-Com `vendas_limpo.csv` pronto, o squad segue para: criar a faixa horária nos relatos, resumir as duas bases por setor e faixa, cruzar, fazer os mapas de calor e calcular a variação das vendas.

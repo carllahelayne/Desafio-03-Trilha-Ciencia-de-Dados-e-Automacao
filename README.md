@@ -51,3 +51,18 @@ Também dá para colar o link na variável `FONTE`, no topo do script. Se o repo
 ## Saída
 
 O arquivo `vendas_limpo.csv`, com as mesmas colunas da base original, já padronizadas, mais a coluna `valor_numero`. Valores ausentes em `qtd_vendas` (7 linhas) foram mantidos como estão, porque essa coluna não é usada no cruzamento.
+
+## Ponto crítico e recomendações
+
+A partir da consolidação por setor (`local`) e faixa horária (`faixa`), o diagnóstico do ponto crítico apontou:
+
+- **Ponto crítico:** Praça de Alimentação (`20h - 22h`)
+- **Motivo principal:** Estoque
+- **Relatos de problema:** 10
+- **Variação de vendas (frente à faixa anterior):** -18.5%
+
+### Recomendações (registradas na aba `Resumo` da planilha do squad)
+
+1. Reforçar o estoque e a reposição antes das 20h na Praça de Alimentação para evitar que os itens acabem no horário de pico.
+2. Revisar a estabilidade dos meios de pagamento e o atendimento entre 20h e 22h para reduzir transações recusadas e a queda nas vendas.
+3. Ampliar o apoio operacional e a equipe no pico para agilizar o serviço e melhorar a avaliação do público.

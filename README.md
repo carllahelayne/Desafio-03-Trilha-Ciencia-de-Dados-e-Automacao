@@ -1,6 +1,26 @@
 # Desafio 03 · Festival Ilha do Som — Limpeza da base de Vendas
 
-Este repositório contém o script que faz a limpeza da base de **vendas por horário** enviada pela produtora do festival. A base limpa é a entrada do cruzamento com os relatos do público e dos mapas de calor.
+Este repositório reúne o nome dos integrantes, os notebooks, planilhas e análises desenvolvidos pelo squad para o **Desafio 03: Festival Ilha do Som**, cruzando os relatos do público com as vendas por setor e faixa horária para identificar o ponto crítico e propor recomendações operacionais.
+
+## Nome dos integrantes
+- EDUARDA DA SILVA SEREJO
+- CARLA HELAINE MONTEIRO VIEIRA
+- LYSIA CATARINA SILVA CUNHA
+- ANTÔNIO JOSÉ LOBATO NOGUEIRA
+- RITA DE CÁSSIA DE JESUS PINHEIRO
+
+## Links do projeto e entrega
+
+- **Planilha do squad (Google Sheets):** https://docs.google.com/spreadsheets/d/1OoFkGOaQnJBbGS02MeeB2MTEBs6JjMa8MH6d1PkPPPY/edit?usp=sharing
+- **Notebook de limpeza de dados (Colab):** https://docs.google.com/spreadsheets/d/1OoFkGOaQnJBbGS02MeeB2MTEBs6JjMa8MH6d1PkPPPY/edit?usp=sharing
+- **Notebook de cruzamento, mapas de calor e ponto crítico:** (Colab) https://colab.research.google.com/drive/1tEMBtn5BpzDH0dAQN9xC-Q8pqf6VEtw-?usp=sharing
+
+## Arquivos do repositório
+
+- `Desafio_03_Limpeza_de_dados.ipynb`: limpeza e padronização da base bruta de vendas (`local`, `faixa`, `estoque_zerado`, remoção de duplicadas e conversão de `valor_numero`), com conferência frente aos valores de referência da aba `LEIA-ME`.
+- `Cruzamento_de_dados_e_mapas_de_calor.ipynb`: cruzamento entre vendas e relatos por setor e faixa horária, geração de mapas de calor, análise de correlação e identificação do ponto crítico com variação de vendas.
+- `Dados brutos – Desafio 03 (Festival Ilha do Som).xlsx`: base original fornecida para o desafio.
+- `Dados limpos _ planilha de venda.xlsx`: base de vendas tratada e padronizada.
 
 ## O que o script faz
 
